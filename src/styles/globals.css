@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Space+Mono:wght@400;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
+body { background: #050508; color: #f0eeea; font-family: 'Cormorant Garamond', serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+::selection { background: rgba(200,151,42,0.25); color: #f0eeea; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0a0a10; }
+::-webkit-scrollbar-thumb { background: #c8972a; border-radius: 2px; }
+
+.section-divider { width: 100%; height: 1px; background: linear-gradient(to right, transparent, rgba(200,151,42,0.3), transparent); }
+.text-gold { background: linear-gradient(135deg, #c8972a 0%, #e8b84b 50%, #c8972a 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.eyebrow { font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: #00e5c8; }
+.input-field { background: rgba(12,12,18,0.8); border: 1px solid rgba(200,151,42,0.2); color: #f0eeea; font-family: 'Cormorant Garamond', serif; font-size: 16px; padding: 14px 18px; width: 100%; outline: none; transition: border-color 0.2s; }
+.input-field:focus { border-color: rgba(200,151,42,0.6); }
+.input-field::placeholder { color: #6a6870; }
+.progress-bar { height: 3px; background: rgba(200,151,42,0.15); position: relative; overflow: hidden; }
+.progress-fill { position: absolute; inset: 0; background: linear-gradient(to right, #c8972a, #e8b84b); }
+
+@keyframes heroReveal { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes scrollPulse { 0%,100% { opacity: 0.3; } 50% { opacity: 1; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
