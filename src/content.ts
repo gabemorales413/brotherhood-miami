@@ -15,8 +15,8 @@ export const SITE = {
     { date: '4',  month: 'JUL', tag: 'Annual Gala',       title: 'BROTHERHOOD GALA', desc: 'Our flagship celebration honoring the men who showed up, suited up, and never gave up.', location: 'Brickell', time: '7PM - Midnight', color: '#0a0808' },
   ],
   testimonials: [
-    { initials: 'DM', name: 'DAVID M.',  role: 'Member since 2021 - Coral Gables', quote: 'Before Brotherhood Miami, I was drifting. These men gave me purpose. My son sees a different father now.' },
-    { initials: 'JR', name: 'JAMES R.',  role: 'Volunteer Leader - Hialeah',       quote: 'I came to one event skeptical. I left changed. The accountability and love these men have for each other is real.' },
+    { initials: 'GM', name: 'Gabriel Morales.',  role: 'Leader', quote: 'Before Brotherhood Miami, I was drifting. These men gave me purpose. My son sees a different father now.' },
+    { initials: 'AF', name: 'Alex Fonseca.',  role: 'Leader - Hialeah',       quote: 'I came to one event skeptical. I left changed. The accountability and love these men have for each other is real.' },
     { initials: 'MT', name: 'MARCO T.',  role: 'Youth Mentor - Overtown',          quote: 'This is not a nonprofit, it is a family. They showed up for me when no one else did. That is Brotherhood Miami.' },
     { initials: 'LC', name: 'LAURA C.',  role: 'Family Supporter - Miami Lakes',   quote: 'Watching my husband transform through this brotherhood has been everything. Brotherhood Miami is proof that it works.' },
   ],
