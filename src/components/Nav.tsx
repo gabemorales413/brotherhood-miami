@@ -14,6 +14,7 @@ export default function Nav() {
     { href: '/mission', label: 'Mission' },
     { href: '/events', label: 'Events' },
     { href: '/volunteer', label: 'Volunteer' },
+    { href: '/merch', label: 'Merch' },
     { href: '/contact', label: 'Contact' },
   ]
   return (
