@@ -15,7 +15,7 @@ export default function ContactPage() {
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(280px,1fr))', gap: '60px', alignItems: 'start' }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
-            {[{ label:'Email', value:'hello@brotherhoodmiami.org'},{ label:'Instagram', value:'@brotherhoodmiamii'},{ label:'Location', value:'Miami, Florida'}].map(item => (
+            {[{ label:'Email', value:'info@brotherhoodmiami.org'},{ label:'Instagram', value:'@brotherhoodmiamii'},{ label:'Location', value:'Miami, Florida'}].map(item => (
               <div key={item.label} style={{ borderBottom: '1px solid rgba(200,151,42,0.1)', paddingBottom: '24px' }}>
                 <div style={{ fontFamily: '"Space Mono",monospace', fontSize: '10px', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(168,170,180,0.5)', marginBottom: '6px' }}>{item.label}</div>
                 <div style={{ fontFamily: '"Cormorant Garamond",serif', fontSize: '20px', color: '#a8aab4' }}>{item.value}</div>
